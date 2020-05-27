@@ -6,6 +6,7 @@ These endpoints can be tested, as seen [here](https://gyazo.com/c2f34d5d3720dbeb
 
 This applies for all routes and their underlying endpoints. Each endpoint tells what can be queried, and how the syntax is supposed to be. 
 
+Some of the endpoints needs authentication. One can be authenticated by using the 'post login' endpoint under [users](https://gyazo.com/064db3df4f401223d11ec5f2c44d2fde). The login credentials are _**string@string.dk**_ as email and _**string**_ as password, as seen on this [picture](https://gyazo.com/5b9464ac24b4928ec901d602e5a2dc2d). After pressing execute, the response body and response header is shown. Here, one needs to copy the [token](https://gyazo.com/5a17abe8dcc20d7ce251e252526feec1) from the response header, and scroll up to the top of the web page. Here an ['authorize'](https://gyazo.com/9ee802895fff60614ee6f61ef52e09cf) button is visible at the upper right corner. The token needs to be pasted into the value text field, as shown ![here](https://gyazo.com/0909e5959bcde3a7f58567b0c1337997). Once the 'authorize' button is pressed, one is [authorized](https://gyazo.com/0e497aeb5f7eeeb540a753f89fe7c3af) and can now test all endpoints and their functionality.
 
 ### Documentation
 Documentation can be found at
